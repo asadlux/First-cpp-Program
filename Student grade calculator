@@ -1,0 +1,29 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+  float num1,num2,num3;
+  float total,persentage;
+  cout<<"Enter 1st subject marks";
+  cin >> num1;
+  cout<<"Enter 2nd subject marks";
+  cin >> num2;
+  cout<<"Enter 3rd subject marks";
+  cin >>num3;
+  total = num1+num2+num3;
+  persentage = (total/300) * 100;
+  cout<<"\ntotal marks :" <<total;
+  cout<<"\npersentage : "<<persentage<<"%";
+  if(persentage>=80)
+  cout<<"\n Grade=A";
+  else if(persentage>=70)
+  cout<<"\n Grade=B";
+  else if(persentage>=60)
+  cout<<"\n Grade= C";
+  else if(persentage>=50)
+  cout<<"\n Grade= D";
+  else 
+  cout<<"\n fail";
+  
+  return 0;
+}
